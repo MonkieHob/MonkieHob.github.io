@@ -1,56 +1,146 @@
 <!DOCTYPE html>
-<html lang="zh-CN">
+<html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>隐私权政策 — dsh-drive</title>
+<title>Privacy Policy — dsh-drive</title>
+<meta name="description" content="Privacy Policy for dsh-drive, a private single-user Google Drive utility.">
 <style>
-  body { font-family: -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif; margin: 0; background: #f5f5f7; color: #1d1d1f; line-height: 1.8; }
-  main { max-width: 720px; margin: 0 auto; padding: 48px 24px; }
-  h1 { font-size: 26px; margin: 0 0 8px; }
-  p.meta { color: #6e6e73; font-size: 13px; margin-top: 0; }
-  h2 { font-size: 17px; margin-top: 28px; }
-  a { color: #0066cc; }
-  .card { background: #fff; border: 1px solid #d2d2d7; border-radius: 12px; padding: 20px 24px; margin-top: 16px; }
+  :root { --fg:#1d1d1f; --muted:#6e6e73; --line:#d2d2d7; --bg:#f5f5f7; }
+  * { box-sizing: border-box; }
+  body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif;
+         margin:0; background:var(--bg); color:var(--fg); line-height:1.75; -webkit-font-smoothing:antialiased; }
+  main { max-width: 780px; margin: 0 auto; padding: 56px 24px 80px; }
+  header { margin-bottom: 32px; }
+  h1 { font-size: 30px; margin: 0 0 6px; letter-spacing: -0.02em; }
+  .meta { color: var(--muted); font-size: 13px; margin: 0; }
+  h2 { font-size: 18px; margin: 34px 0 8px; letter-spacing: -0.01em; }
+  h3 { font-size: 15px; margin: 20px 0 6px; }
+  p, li { font-size: 15px; }
+  p { margin: 9px 0; }
+  ul { margin: 9px 0; padding-left: 22px; }
+  li { margin: 5px 0; }
+  a { color: #0066cc; text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  .card { background:#fff; border:1px solid var(--line); border-radius:12px; padding:20px 24px; margin:16px 0; }
+  code { background:#ececf0; border-radius:4px; padding:1px 5px; font-size:13px; }
+  nav.toc { background:#fff; border:1px solid var(--line); border-radius:12px; padding:16px 24px; margin:18px 0 8px; }
+  nav.toc ol { margin: 6px 0 0; padding-left: 20px; font-size: 14px; }
+  nav.toc li { margin: 3px 0; }
+  footer { margin-top: 48px; padding-top: 20px; border-top: 1px solid var(--line); color: var(--muted); font-size: 13px; }
 </style>
 </head>
 <body>
 <main>
-  <h1>隐私权政策</h1>
-  <p class="meta">更新日期：2026-12-07 · 应用于个人 OAuth 客户端「dsh-drive」</p>
+  <header>
+    <h1>Privacy Policy</h1>
+    <p class="meta">Effective 7 December 2026 · applies to the OAuth application <strong>dsh-drive</strong> · <a href="./">Back to home</a></p>
+  </header>
 
-  <div class="card">
-    <h2>一、应用范围</h2>
-    <p>本隐私权政策适用于 OAuth 应用「dsh-drive」（桌面客户端，仅限应用开发者本人使用）。该应用不向公众提供服务，唯一授权用户为应用开发者本人的 Google 账号。</p>
-  </div>
+  <p>This Privacy Policy explains what data <strong>dsh-drive</strong> ("the Application") accesses, why it accesses that data, how that data is handled, and what control the user retains. It applies to the Application and to this website.</p>
 
-  <div class="card">
-    <h2>二、访问的数据</h2>
-    <p>经账号所有者本人以 OAuth 2.0 明确授权后，本应用通过 Google Drive API 访问<b>本人自己的 Google Drive</b>，范围包括：</p>
-    <ul>
-      <li>查看、列出 Drive 中的文件与文件夹元数据；</li>
-      <li>读取、下载本人 Drive 中文件的内容；</li>
-      <li>向本人 Drive 上传、更新文件。</li>
-    </ul>
-    <p>本应用<b>不会</b>访问任何其他用户的 Google 数据，也<b>不会</b>将其用于开发、改进或训练任何机器学习或通用 AI 模型。</p>
-  </div>
+  <nav class="toc">
+    <strong>Contents</strong>
+    <ol>
+      <li><a href="#scope">Who this policy applies to</a></li>
+      <li><a href="#access">What data the Application accesses</a></li>
+      <li><a href="#use">How the data is used</a></li>
+      <li><a href="#share">Data sharing and disclosure</a></li>
+      <li><a href="#storage">Storage, location, and retention</a></li>
+      <li><a href="#security">Security</a></li>
+      <li><a href="#limited-use">Google API Services User Data Policy</a></li>
+      <li><a href="#rights">Your rights: revoke access and delete data</a></li>
+      <li><a href="#children">Children's privacy</a></li>
+      <li><a href="#changes">Changes to this policy</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ol>
+  </nav>
 
-  <div class="card">
-    <h2>三、数据的存储与使用</h2>
-    <p>访问令牌仅保存在应用开发者本人控制的服务器上（文件权限 0600）；下载的文件仅缓存在该服务器本地供本人使用。数据不与任何第三方共享、不出售、不用于广告。</p>
-  </div>
+  <h2 id="scope">1. Who this policy applies to</h2>
+  <p>dsh-drive is a <strong>private, single-user desktop application</strong>. It is not offered to the public, has no registration flow, and has exactly one authorized user: the developer who created and operates it.</p>
+  <p>This policy therefore describes the handling of data belonging to <strong>that one user's own Google account</strong>. No other person can grant the Application access to their Google account, and the Application does not solicit or accept access from anyone else.</p>
 
-  <div class="card">
-    <h2>四、数据删除与撤销授权</h2>
-    <p>本人可随时在 Google 账号「安全性 → 第三方应用访问权限」中撤销本应用的授权；撤销后所有访问立即停止，服务器上的令牌与缓存文件可随时删除。</p>
-  </div>
+  <h2 id="access">2. What data the Application accesses</h2>
+  <p>After the authorized user grants consent through Google's OAuth 2.0 flow, the Application may access the following, and only the following:</p>
+  <ul>
+    <li><strong>Google Drive file and folder metadata</strong> — names, identifiers, MIME types, sizes, timestamps, and folder structure of files owned by the authorized account.</li>
+    <li><strong>Google Drive file content</strong> — the bytes of files the authorized user chooses to view, download, or upload.</li>
+    <li><strong>Basic account identifier</strong> — the email address associated with the authorized Google account, used solely to confirm which account is connected.</li>
+  </ul>
+  <p>The Application requests the Drive scope needed to perform the file operations described on the home page. It does not request or access Gmail, Calendar, Contacts, Photos, location data, health data, or any other Google service.</p>
 
-  <div class="card">
-    <h2>五、联系方式</h2>
-    <p>本应用为个人自用工具，如有疑问可通过应用注册时提供的开发者电子邮箱联系。</p>
-  </div>
+  <h2 id="use">3. How the data is used</h2>
+  <p>Data is used exclusively to provide the file-management functions the user requests:</p>
+  <ul>
+    <li>Displaying the folder and file listing of the user's own Drive.</li>
+    <li>Retrieving and previewing a file the user selects.</li>
+    <li>Downloading a selected file to the user's own private server.</li>
+    <li>Uploading a file from that private server back to the user's own Drive.</li>
+  </ul>
+  <p>Data is <strong>not</strong> used for advertising, profiling, analytics, model training, content recommendation, resale, or any purpose unrelated to the file operations above. No automated decision-making is performed on Google user data.</p>
 
-  <p style="margin-top:32px;"><a href="./">← 返回应用主页</a></p>
+  <h2 id="share">4. Data sharing and disclosure</h2>
+  <p>The Application <strong>does not sell, rent, trade, or share</strong> Google user data with any third party. There are no advertising networks, analytics providers, data brokers, or subprocessors involved.</p>
+  <p>Data is disclosed only if strictly required by applicable law or a valid legal process, and only to the extent required.</p>
+
+  <h2 id="storage">5. Storage, location, and retention</h2>
+  <h3>OAuth credentials</h3>
+  <p>OAuth refresh and access tokens are stored in a configuration file on the user's own private server, readable only by that server's operating-system account (file mode <code>0600</code>). Tokens are retained until the user revokes access or removes the configuration.</p>
+
+  <h3>File content</h3>
+  <p>When the user requests a download, the file is transferred directly from Google Drive to the user's private server, where it remains stored as an ordinary file until the user deletes it. When the user requests an upload, the file goes from that server to Drive. In both directions the transfer is between the user's own Google account and the user's own server; no intermediate third-party storage is used.</p>
+
+  <h3>Metadata and indexes</h3>
+  <p>Folder and file listings are cached in memory or on the private server only to make browsing responsive. Cache entries expire automatically and can be cleared at any time.</p>
+
+  <h3>No central database</h3>
+  <p>The Application operates no central server, no shared database, and no cloud backend controlled by the developer. There is nothing to retain on the developer's side beyond the private server described above.</p>
+
+  <h2 id="security">6. Security</h2>
+  <ul>
+    <li>All communication with Google APIs uses HTTPS/TLS.</li>
+    <li>OAuth tokens are stored with restrictive filesystem permissions and are never exposed in web pages, logs, or client-side code.</li>
+    <li>Access to the private server is restricted to the developer, protected by authentication at the network gateway.</li>
+    <li>The Application follows the principle of least privilege: it requests only the Google Drive scope required for the file operations it performs.</li>
+  </ul>
+
+  <h2 id="limited-use">7. Google API Services User Data Policy</h2>
+  <p>dsh-drive's use and transfer of information received from Google APIs adheres to the <a href="https://developers.google.com/terms/api-services-user-data-policy" rel="noopener">Google API Services User Data Policy</a>, including the <strong>Limited Use</strong> requirements. Specifically:</p>
+  <ul>
+    <li>Google user data is used only to provide or improve the user-facing features described in this policy.</li>
+    <li>Google user data is not transferred to third parties except as necessary to provide those features, to comply with applicable law, or as part of a merger or acquisition with prior user consent.</li>
+    <li>Google user data is not used for serving advertisements, including personalized or retargeted advertising.</li>
+    <li>No human reads Google user data, except where the user gives explicit consent, where necessary for security purposes, or to comply with applicable law.</li>
+    <li>The Application does not use Google APIs or Google user data to create, generate, or distribute AI-generated non-consensual intimate imagery (AI NCII) or any comparable harmful synthetic content, and performs no generative AI processing of Google user data.</li>
+  </ul>
+
+  <h2 id="rights">8. Your rights: revoke access and delete data</h2>
+  <p>The authorized user retains full control and can, at any time:</p>
+  <h3>Revoke the Application's access</h3>
+  <p>Visit <a href="https://myaccount.google.com/permissions" rel="noopener">Google Account → Security → Third-party apps with account access</a>, select <strong>dsh-drive</strong>, and remove its access. Revocation takes effect immediately; the Application can no longer read or write the user's Drive.</p>
+  <h3>Delete stored data</h3>
+  <p>Because all data lives on the user's own private server, deleting it is entirely under the user's control:</p>
+  <ul>
+    <li>Delete downloaded files from the server's filesystem.</li>
+    <li>Delete the OAuth token configuration file to remove stored credentials.</li>
+    <li>Clear the local listing cache at any time.</li>
+  </ul>
+  <p>No copy of this data is held anywhere else, so once it is deleted locally it no longer exists.</p>
+  <h3>Access and portability</h3>
+  <p>All accessed data originates in, and remains available through, the user's own Google account and Google Takeout; the Application creates no separate store that would need to be exported.</p>
+
+  <h2 id="children">9. Children's privacy</h2>
+  <p>The Application is a personal developer tool and is not directed to children. It does not knowingly collect any information from children.</p>
+
+  <h2 id="changes">10. Changes to this policy</h2>
+  <p>If this policy changes, the revised version will be published on this page with an updated effective date. Material changes will be reflected here before they take effect.</p>
+
+  <h2 id="contact">11. Contact</h2>
+  <p>Questions, requests, or complaints about this Privacy Policy or the handling of data can be directed to the developer's support email address registered for the <code>dsh-drive</code> OAuth client in Google Cloud, or raised at <a href="https://github.com/MonkieHob" rel="noopener">github.com/MonkieHob</a>.</p>
+
+  <footer>
+    dsh-drive · Privacy Policy · effective 7 December 2026 · <a href="./">Home</a>
+  </footer>
 </main>
 </body>
 </html>
